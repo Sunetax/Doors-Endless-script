@@ -28,6 +28,9 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/itsmineaacrosswood/Do
 task.wait(3)
 loadstring(game:HttpGet("https://raw.githubusercontent.com/itsmineaacrosswood/Doors-Endless-script/refs/heads/main/Effects"))()
 
+task.wait(3)
+loadstring(game:HttpGet("https://raw.githubusercontent.com/itsmineaacrosswood/Doors-Endless-script/refs/heads/main/ChristmasUpade.lua"))()
+
 -- Matcher
 coroutine.wrap(function()
     while true do
