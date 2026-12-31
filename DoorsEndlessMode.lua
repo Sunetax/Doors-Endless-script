@@ -29,7 +29,7 @@ task.wait(3)
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Sunetax/Doors-Endless-script/refs/heads/main/Effects"))()
 
 task.wait(3)
-loadstring(game:HttpGet("https://raw.githubusercontent.com/Sunetax/Doors-Endless-script/refs/heads/main/ChristmasUpade.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Sunetax/Doors-Endless-script/refs/heads/main/ChristmasUpdate.lua"))()
 
 -- Matcher
 coroutine.wrap(function()
